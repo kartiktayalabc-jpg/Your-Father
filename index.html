@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tidewell Coffee</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=DM+Sans:wght@400;500;700&display=swap">
+<style>
+html{scroll-behavior:smooth}
+body{margin:0;background:#EEF1EE}
+a{color:#10272E;text-decoration:none}
+a:hover{color:#B35D08}
+.btn:hover{filter:brightness(0.94)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #E58B2A;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div style="box-sizing: border-box; width: 100%; background: #EEF1EE; color: #10272E; font-family: 'DM Sans', system-ui, sans-serif; font-size: 16px; line-height: 1.6">
+
+<!-- NAV -->
+<header style="box-sizing: border-box; max-width: 1200px; margin: 0 auto; padding: 28px 40px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px">
+<a href="#top" style="display: flex; align-items: center; gap: 10px; font-family: 'Bricolage Grotesque', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; font-size: 26px; letter-spacing: -0.02em; line-height: 1">
+<svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="14" fill="#10272E"></circle><path d="M5.5 16c3.2-4.4 6.4-4.4 9.5 0s6.3 4.4 9.5 0" stroke="#E58B2A" stroke-width="2.6" fill="none" stroke-linecap="round"></path></svg>
+Tidewell
+</a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 32px; font-size: 15px; font-weight: 500">
+<a href="#coffees">Coffees</a>
+<a href="#process">How we roast</a>
+<a href="#plans">Subscriptions</a>
+<a href="#visit">Visit</a>
+<a class="btn" href="#coffees" style="background: #10272E; color: #EEF1EE; padding: 12px 22px; border-radius: 999px; font-weight: 500">Shop beans</a>
+</nav>
+</header>
+
+<!-- HERO -->
+<section id="top" style="box-sizing: border-box; max-width: 1200px; margin: 0 auto; padding: 40px 40px 104px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
+<div style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+<p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #4B5F63">Single-origin coffee, roasted to order</p>
+<h1 style="margin: 0; font-family: 'Bricolage Grotesque', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; font-size: clamp(46px, 7.4vw, 92px); line-height: 0.98; letter-spacing: -0.035em; text-wrap: balance">Roasted small.<br>Poured slow.</h1>
+<p style="margin: 0; max-width: 520px; font-size: 19px; line-height: 1.6; color: #35494E">Tidewell roasts one origin at a time, in 12-kilo batches every Tuesday and Friday. Every bag leaves the roastery within two days of packing, so the beans reach your kettle in their best week.</p>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px">
+<a class="btn" href="#coffees" style="background: #E58B2A; color: #10272E; padding: 16px 30px; border-radius: 999px; font-weight: 700; font-size: 16px">Shop this week's roast</a>
+<a href="#process" style="font-weight: 500; border-bottom: 2px solid #10272E; padding-bottom: 2px">See how we roast</a>
+</div>
+</div>
+<div style="flex: 1 1 380px; min-width: 0; max-width: 520px; position: relative">
+<svg viewBox="0 0 520 520" role="img" aria-label="A cup of coffee seen from above, surrounded by roasted beans" style="display: block; width: 100%; height: auto">
+<defs>
+<radialGradient id="crema" cx="50%" cy="50%" r="50%">
+<stop offset="0" stop-color="#9A5F34"></stop>
+<stop offset="0.65" stop-color="#6B3F24"></stop>
+<stop offset="1" stop-color="#3B2418"></stop>
+</radialGradient>
+</defs>
+<circle cx="260" cy="260" r="250" fill="#DCE7E3"></circle>
+<circle cx="260" cy="260" r="196" fill="#FFFFFF" stroke="#CBD5D2" stroke-width="2"></circle>
+<circle cx="260" cy="260" r="168" fill="none" stroke="#E3EAE7" stroke-width="2"></circle>
+<path d="M396 238h42a22 22 0 0 1 0 44h-42" fill="#F7F9F7" stroke="#10272E" stroke-width="2.5"></path>
+<circle cx="260" cy="260" r="142" fill="#F7F9F7" stroke="#10272E" stroke-width="2.5"></circle>
+<circle cx="260" cy="260" r="116" fill="url(#crema)"></circle>
+<circle cx="260" cy="260" r="32" fill="none" stroke="#C98B53" stroke-width="5" stroke-linecap="round" stroke-dasharray="110 92" transform="rotate(-20 260 260)"></circle>
+<circle cx="260" cy="260" r="58" fill="none" stroke="#C98B53" stroke-width="5" stroke-linecap="round" stroke-dasharray="190 175" transform="rotate(70 260 260)"></circle>
+<circle cx="260" cy="260" r="84" fill="none" stroke="#B87843" stroke-width="5" stroke-linecap="round" stroke-dasharray="260 268" transform="rotate(160 260 260)"></circle>
+<g transform="translate(74 96) rotate(-32)"><ellipse rx="30" ry="19" fill="#4A2E1E"></ellipse><path d="M-26 0C-9 -8 9 8 26 0" stroke="#DCE7E3" stroke-width="2.5" fill="none" stroke-linecap="round"></path></g>
+<g transform="translate(452 78) rotate(26)"><ellipse rx="30" ry="19" fill="#4A2E1E"></ellipse><path d="M-26 0C-9 -8 9 8 26 0" stroke="#DCE7E3" stroke-width="2.5" fill="none" stroke-linecap="round"></path></g>
+<g transform="translate(62 452) rotate(40)"><ellipse rx="30" ry="19" fill="#4A2E1E"></ellipse><path d="M-26 0C-9 -8 9 8 26 0" stroke="#DCE7E3" stroke-width="2.5" fill="none" stroke-linecap="round"></path></g>
+<g transform="translate(448 446) rotate(-18)"><ellipse rx="30" ry="19" fill="#4A2E1E"></ellipse><path d="M-26 0C-9 -8 9 8 26 0" stroke="#DCE7E3" stroke-width="2.5" fill="none" stroke-linecap="round"></path></g>
+<g transform="translate(262 28) rotate(8)"><ellipse rx="22" ry="14" fill="#6B3F24"></ellipse><path d="M-19 0C-7 -6 7 6 19 0" stroke="#DCE7E3" stroke-width="2" fill="none" stroke-linecap="round"></path></g>
+</svg>
+<div style="position: absolute; left: -4px; bottom: 6%; width: 116px; height: 116px; border-radius: 50%; background: #E58B2A; color: #10272E; display: flex; align-items: center; justify-content: center; text-align: center; font-size: 14px; font-weight: 700; line-height: 1.25; transform: rotate(-8deg)">Roasted<br>every<br>Tuesday</div>
+</div>
+</section>
+
+<!-- COFFEES -->
+<section id="coffees" style="box-sizing: border-box; max-width: 1200px; margin: 0 auto; padding: 24px 40px 104px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px 48px; margin-bottom: 40px">
+<h2 style="margin: 0; flex: 1 1 420px; min-width: 0; font-family: 'Bricolage Grotesque', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; font-size: clamp(34px, 4.6vw, 56px); line-height: 1.04; letter-spacing: -0.03em; text-wrap: balance">Three coffees on the bench this week</h2>
+<p style="margin: 0; flex: 1 1 320px; min-width: 0; max-width: 420px; color: #4B5F63; font-size: 17px">Each lot is bought from one cooperative or estate, roasted on its own and sold in 250 g bags. The roast bar shows how far each one goes.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; align-items: stretch">
+
+<article style="display: flex; flex-direction: column; background: #FFFFFF; border: 1px solid #CBD5D2; border-radius: 4px; overflow: hidden">
+<div style="display: flex; flex-direction: column; gap: 56px; padding: 28px; background: #DCE7E3">
+<div style="display: flex; justify-content: space-between; gap: 12px; font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #35494E"><span>Ethiopia</span><span style="font-variant-numeric: tabular-nums">2,000 m</span></div>
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; font-size: 32px; line-height: 1.05; letter-spacing: -0.02em">Guji Hambela</h3>
+</div>
+<div style="flex: 1; display: flex; flex-direction: column; gap: 18px; padding: 28px">
+<p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #4B5F63">Washed</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.45">Bergamot, peach tea and honeysuckle.</p>
+<div style="display: flex; align-items: center; gap: 14px; font-size: 14px; color: #4B5F63">
+<span style="width: 40px">Roast</span>
+<span aria-hidden="true" style="flex: 1; display: flex; gap: 4px"><span style="flex: 1; height: 8px; background: #10272E"></span><span style="flex: 1; height: 8px; background: #10272E"></span><span style="flex: 1; height: 8px; background: #D4DDDA"></span><span style="flex: 1; height: 8px; background: #D4DDDA"></span><span style="flex: 1; height: 8px; background: #D4DDDA"></span></span>
+<span style="width: 48px; text-align: right">Light</span>
+</div>
+<div style="margin-top: auto; padding-top: 18px; border-top: 1px solid #E3EAE7; display: flex; align-items: center; justify-content: space-between; gap: 12px">
+<p style="margin: 0; font-size: 22px; font-weight: 700; font-variant-numeric: tabular-nums">₹690 <span style="font-size: 14px; font-weight: 400; color: #4B5F63">/ 250 g</span></p>
+<button type="button" class="btn" style="background: #10272E; color: #EEF1EE; border: 0; border-radius: 999px; padding: 11px 20px; font-family: inherit; font-size: 15px; font-weight: 500; cursor: pointer">Add to bag</button>
+</div>
+</div>
+</article>
+
+<article style="display: flex; flex-direction: column; background: #FFFFFF; border: 1px solid #CBD5D2; border-radius: 4px; overflow: hidden">
+<div style="display: flex; flex-direction: column; gap: 56px; padding: 28px; background: #F2E2CC">
+<div style="display: flex; justify-content: space-between; gap: 12px; font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #4A3A27"><span>Colombia</span><span style="font-variant-numeric: tabular-nums">1,700 m</span></div>
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; font-size: 32px; line-height: 1.05; letter-spacing: -0.02em">Huila Pitalito</h3>
+</div>
+<div style="flex: 1; display: flex; flex-direction: column; gap: 18px; padding: 28px">
+<p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #4B5F63">Honey process</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.45">Red apple, caramel and cocoa nib.</p>
+<div style="display: flex; align-items: center; gap: 14px; font-size: 14px; color: #4B5F63">
+<span style="width: 40px">Roast</span>
+<span aria-hidden="true" style="flex: 1; display: flex; gap: 4px"><span style="flex: 1; height: 8px; background: #10272E"></span><span style="flex: 1; height: 8px; background: #10272E"></span><span style="flex: 1; height: 8px; background: #10272E"></span><span style="flex: 1; height: 8px; background: #D4DDDA"></span><span style="flex: 1; height: 8px; background: #D4DDDA"></span></span>
+<span style="width: 48px; text-align: right">Medium</span>
+</div>
+<div style="margin-top: auto; padding-top: 18px; border-top: 1px solid #E3EAE7; display: flex; align-items: center; justify-content: space-between; gap: 12px">
+<p style="margin: 0; font-size: 22px; font-weight: 700; font-variant-numeric: tabular-nums">₹610 <span style="font-size: 14px; font-weight: 400; color: #4B5F63">/ 250 g</span></p>
+<button type="button" class="btn" style="background: #10272E; color: #EEF1EE; border: 0; border-radius: 999px; padding: 11px 20px; font-family: inherit; font-size: 15px; font-weight: 500; cursor: pointer">Add to bag</button>
+</div>
+</div>
+</article>
+
+<article style="display: flex; flex-direction: column; background: #FFFFFF; border: 1px solid #CBD5D2; border-radius: 4px; overflow: hidden">
+<div style="display: flex; flex-direction: column; gap: 56px; padding: 28px; background: #E8D3C7">
+<div style="display: flex; justify-content: space-between; gap: 12px; font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #4F3426"><span>Brazil</span><span style="font-variant-numeric: tabular-nums">1,100 m</span></div>
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; font-size: 32px; line-height: 1.05; letter-spacing: -0.02em">Sul de Minas</h3>
+</div>
+<div style="flex: 1; display: flex; flex-direction: column; gap: 18px; padding: 28px">
+<p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #4B5F63">Natural</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.45">Hazelnut, dark chocolate and orange peel.</p>
+<div style="display: flex; align-items: center; gap: 14px; font-size: 14px; color: #4B5F63">
+<span style="width: 40px">Roast</span>
+<span aria-hidden="true" style="flex: 1; display: flex; gap: 4px"><span style="flex: 1; height: 8px; background: #10272E"></span><span style="flex: 1; height: 8px; background: #10272E"></span><span style="flex: 1; height: 8px; background: #10272E"></span><span style="flex: 1; height: 8px; background: #10272E"></span><span style="flex: 1; height: 8px; background: #D4DDDA"></span></span>
+<span style="width: 48px; text-align: right">Dark</span>
+</div>
+<div style="margin-top: auto; padding-top: 18px; border-top: 1px solid #E3EAE7; display: flex; align-items: center; justify-content: space-between; gap: 12px">
+<p style="margin: 0; font-size: 22px; font-weight: 700; font-variant-numeric: tabular-nums">₹540 <span style="font-size: 14px; font-weight: 400; color: #4B5F63">/ 250 g</span></p>
+<button type="button" class="btn" style="background: #10272E; color: #EEF1EE; border: 0; border-radius: 999px; padding: 11px 20px; font-family: inherit; font-size: 15px; font-weight: 500; cursor: pointer">Add to bag</button>
+</div>
+</div>
+</article>
+
+</div>
+</section>
+
+<!-- PROCESS -->
+<section id="process" style="background: #10272E; color: #EEF1EE">
+<div style="box-sizing: border-box; max-width: 1200px; margin: 0 auto; padding: 104px 40px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px 48px; margin-bottom: 56px">
+<h2 style="margin: 0; flex: 1 1 420px; min-width: 0; font-family: 'Bricolage Grotesque', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; font-size: clamp(34px, 4.6vw, 56px); line-height: 1.04; letter-spacing: -0.03em; text-wrap: balance">Four steps, no warehouse shelf</h2>
+<p style="margin: 0; flex: 1 1 320px; min-width: 0; max-width: 420px; color: #A9BDBF; font-size: 17px">Coffee tastes best after a short rest and before a long wait. We plan the week around that window.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 40px 32px">
+<div style="display: flex; flex-direction: column; gap: 14px; padding-top: 22px; border-top: 1px solid #3A5560">
+<p style="margin: 0; display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #E58B2A"><span style="width: 10px; height: 10px; border-radius: 50%; background: #E58B2A"></span>Day 0</p>
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; font-size: 28px; letter-spacing: -0.02em">Roast</h3>
+<p style="margin: 0; color: #A9BDBF">Tuesday and Friday mornings, one origin at a time, tasted before it is bagged.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px; padding-top: 22px; border-top: 1px solid #3A5560">
+<p style="margin: 0; display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #E58B2A"><span style="width: 10px; height: 10px; border-radius: 50%; background: #E58B2A"></span>Day 1 to 3</p>
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; font-size: 28px; letter-spacing: -0.02em">Rest</h3>
+<p style="margin: 0; color: #A9BDBF">Beans sit in sealed bins while the gas from roasting settles and the flavour rounds out.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px; padding-top: 22px; border-top: 1px solid #3A5560">
+<p style="margin: 0; display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #E58B2A"><span style="width: 10px; height: 10px; border-radius: 50%; background: #E58B2A"></span>Day 3</p>
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; font-size: 28px; letter-spacing: -0.02em">Pack</h3>
+<p style="margin: 0; color: #A9BDBF">Weighed and bagged to order, with a one-way valve and the roast date printed on the label.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px; padding-top: 22px; border-top: 1px solid #3A5560">
+<p style="margin: 0; display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #E58B2A"><span style="width: 10px; height: 10px; border-radius: 50%; background: #E58B2A"></span>Day 4 to 5</p>
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; font-size: 28px; letter-spacing: -0.02em">Ship</h3>
+<p style="margin: 0; color: #A9BDBF">Posted within 48 hours of packing, so the bag reaches you in its best week.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- PLANS -->
+<section id="plans" style="box-sizing: border-box; max-width: 1200px; margin: 0 auto; padding: 104px 40px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px 48px; margin-bottom: 40px">
+<h2 style="margin: 0; flex: 1 1 420px; min-width: 0; font-family: 'Bricolage Grotesque', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; font-size: clamp(34px, 4.6vw, 56px); line-height: 1.04; letter-spacing: -0.03em; text-wrap: balance">Fresh coffee on a schedule</h2>
+<p style="margin: 0; flex: 1 1 320px; min-width: 0; max-width: 420px; color: #4B5F63; font-size: 17px">Pick how often a bag arrives. Skip, pause or change origin from your account any time before the roast.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; align-items: stretch">
+
+<div style="display: flex; flex-direction: column; gap: 24px; padding: 32px; background: #FFFFFF; border: 1px solid #CBD5D2; border-radius: 4px">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; font-size: 26px; letter-spacing: -0.02em">Weekly</h3>
+<p style="margin: 0; color: #4B5F63">About two cups a day</p>
+</div>
+<p style="margin: 0; font-family: 'Bricolage Grotesque', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; font-size: 52px; line-height: 1; letter-spacing: -0.03em; font-variant-numeric: tabular-nums">₹590 <span style="font-family: 'DM Sans', system-ui, sans-serif; font-size: 15px; font-weight: 400; letter-spacing: 0; color: #4B5F63">/ delivery</span></p>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px">
+<li style="display: flex; gap: 12px; align-items: flex-start"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" style="flex: none; margin-top: 4px"><path d="M3 9.5l4 4 8-9" stroke="#10272E" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg>250 g bag every week</li>
+<li style="display: flex; gap: 12px; align-items: flex-start"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" style="flex: none; margin-top: 4px"><path d="M3 9.5l4 4 8-9" stroke="#10272E" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg>Whichever origin is on the bench</li>
+<li style="display: flex; gap: 12px; align-items: flex-start"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" style="flex: none; margin-top: 4px"><path d="M3 9.5l4 4 8-9" stroke="#10272E" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg>Free shipping</li>
+</ul>
+<button type="button" class="btn" style="margin-top: auto; background: #10272E; color: #EEF1EE; border: 0; border-radius: 999px; padding: 15px 24px; font-family: inherit; font-size: 16px; font-weight: 500; cursor: pointer">Start weekly</button>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 24px; padding: 32px; background: #10272E; color: #EEF1EE; border: 1px solid #10272E; border-radius: 4px">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px">
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; font-size: 26px; letter-spacing: -0.02em">Fortnightly</h3>
+<span style="background: #E58B2A; color: #10272E; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 4px 10px; border-radius: 999px">Good first pick</span>
+</div>
+<p style="margin: 0; color: #A9BDBF">About one cup a day</p>
+</div>
+<p style="margin: 0; font-family: 'Bricolage Grotesque', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; font-size: 52px; line-height: 1; letter-spacing: -0.03em; font-variant-numeric: tabular-nums">₹620 <span style="font-family: 'DM Sans', system-ui, sans-serif; font-size: 15px; font-weight: 400; letter-spacing: 0; color: #A9BDBF">/ delivery</span></p>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px">
+<li style="display: flex; gap: 12px; align-items: flex-start"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" style="flex: none; margin-top: 4px"><path d="M3 9.5l4 4 8-9" stroke="#E58B2A" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg>250 g bag every two weeks</li>
+<li style="display: flex; gap: 12px; align-items: flex-start"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" style="flex: none; margin-top: 4px"><path d="M3 9.5l4 4 8-9" stroke="#E58B2A" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg>Choose your origin each time, or leave it to us</li>
+<li style="display: flex; gap: 12px; align-items: flex-start"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" style="flex: none; margin-top: 4px"><path d="M3 9.5l4 4 8-9" stroke="#E58B2A" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg>Free shipping</li>
+</ul>
+<button type="button" class="btn" style="margin-top: auto; background: #E58B2A; color: #10272E; border: 0; border-radius: 999px; padding: 15px 24px; font-family: inherit; font-size: 16px; font-weight: 700; cursor: pointer">Start fortnightly</button>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 24px; padding: 32px; background: #FFFFFF; border: 1px solid #CBD5D2; border-radius: 4px">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; font-size: 26px; letter-spacing: -0.02em">Monthly</h3>
+<p style="margin: 0; color: #4B5F63">For a slower pace or a shared kitchen</p>
+</div>
+<p style="margin: 0; font-family: 'Bricolage Grotesque', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; font-size: 52px; line-height: 1; letter-spacing: -0.03em; font-variant-numeric: tabular-nums">₹1,150 <span style="font-family: 'DM Sans', system-ui, sans-serif; font-size: 15px; font-weight: 400; letter-spacing: 0; color: #4B5F63">/ delivery</span></p>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px">
+<li style="display: flex; gap: 12px; align-items: flex-start"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" style="flex: none; margin-top: 4px"><path d="M3 9.5l4 4 8-9" stroke="#10272E" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg>Two 250 g bags, two different origins</li>
+<li style="display: flex; gap: 12px; align-items: flex-start"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" style="flex: none; margin-top: 4px"><path d="M3 9.5l4 4 8-9" stroke="#10272E" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg>Tasting card with each bag</li>
+<li style="display: flex; gap: 12px; align-items: flex-start"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" style="flex: none; margin-top: 4px"><path d="M3 9.5l4 4 8-9" stroke="#10272E" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg>Free shipping</li>
+</ul>
+<button type="button" class="btn" style="margin-top: auto; background: #10272E; color: #EEF1EE; border: 0; border-radius: 999px; padding: 15px 24px; font-family: inherit; font-size: 16px; font-weight: 500; cursor: pointer">Start monthly</button>
+</div>
+
+</div>
+</section>
+
+<!-- VISIT + FOOTER -->
+<footer id="visit" style="border-top: 1px solid #CBD5D2; background: #E3EAE7">
+<div style="box-sizing: border-box; max-width: 1200px; margin: 0 auto; padding: 88px 40px 48px; display: flex; flex-direction: column; gap: 64px">
+<div style="display: flex; flex-wrap: wrap; gap: 48px 64px">
+<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; font-size: clamp(32px, 4vw, 48px); line-height: 1.05; letter-spacing: -0.03em">Visit the roastery</h2>
+<p style="margin: 0; max-width: 420px; color: #35494E; font-size: 17px">Watch a batch come off the roaster and taste the week's coffees at the counter. [YOUR ADDRESS]</p>
+<div style="display: grid; grid-template-columns: auto 1fr; gap: 6px 28px; max-width: 360px; font-size: 16px; font-variant-numeric: tabular-nums">
+<span style="font-weight: 700">Tue to Fri</span><span>8:00 to 16:00</span>
+<span style="font-weight: 700">Saturday</span><span>9:00 to 17:00</span>
+<span style="font-weight: 700">Sunday</span><span>9:00 to 14:00</span>
+<span style="font-weight: 700">Monday</span><span>Closed</span>
+</div>
+</div>
+<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 16px; max-width: 480px">
+<label for="notes-email" style="font-family: 'Bricolage Grotesque', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; font-size: 28px; letter-spacing: -0.02em; line-height: 1.15">Roasting notes, once a week</label>
+<p style="margin: 0; color: #35494E">The next origin, the roast level and how we would brew it. Sent on Tuesdays.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<input id="notes-email" type="email" placeholder="you@example.com" style="flex: 1 1 220px; min-width: 0; box-sizing: border-box; padding: 14px 18px; border: 1px solid #8FA3A5; border-radius: 999px; background: #FFFFFF; color: #10272E; font-family: inherit; font-size: 16px">
+<button type="button" class="btn" style="background: #10272E; color: #EEF1EE; border: 0; border-radius: 999px; padding: 14px 26px; font-family: inherit; font-size: 16px; font-weight: 500; cursor: pointer">Subscribe</button>
+</div>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 32px; padding-top: 28px; border-top: 1px solid #BCC9C6; font-size: 14px; color: #4B5F63">
+<p style="margin: 0">© Tidewell Coffee. A sample website made for design.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 24px">
+<a href="#coffees" style="color: #35494E">Coffees</a>
+<a href="#process" style="color: #35494E">How we roast</a>
+<a href="#plans" style="color: #35494E">Subscriptions</a>
+<a href="#top" style="color: #35494E">Back to top</a>
+</div>
+</div>
+</div>
+</footer>
+
+</div>
+</body>
+</html>
